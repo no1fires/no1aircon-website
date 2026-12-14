@@ -408,13 +408,14 @@ export const towns = [
     slug: 'bournemouth',
     name: 'Bournemouth',
     county: 'Dorset',
-    title: 'Air Conditioning in Bournemouth | No1 Air Con',
-    description: 'Air conditioning installation in Bournemouth from our Ringwood showroom. A real Daikin dining-room job is written up, with photos.',
-    h1: 'Air conditioning in Bournemouth',
+    miles: 10,
+    title: 'Air Conditioning Installers Bournemouth | No1 Air Con',
+    description: 'Air conditioning installers in Bournemouth, about 10 miles from our Ringwood showroom, covering Boscombe, Southbourne, Westbourne, Christchurch and Poole.',
+    h1: 'Air conditioning installers in Bournemouth',
     eyebrow: 'Dorset',
-    lead: 'Bournemouth is on the Dorset coast. The showroom is in Ringwood, and Bournemouth is one of the places already named as inside our 25 mile radius. The page is built around a dining-room install we finished there in July 2026.',
+    lead: 'Bournemouth is on the Dorset coast, about 10 miles from the Ringwood showroom. We cover the town, including Boscombe, Southbourne and Westbourne. This page is built around a dining-room install we finished there in July 2026.',
     paragraphs: [
-      'Bournemouth is a large coastal town: flats and guest houses nearer the seafront, and family houses further back. A wall unit in a dining room is a different conversation from cooling a whole guest house. We size the room we are asked to do, from photos, measurements and a floor plan.',
+      'Bournemouth is a large coastal town: flats and guest houses nearer the seafront, and family houses further back. Boscombe, Southbourne and Westbourne are part of the same town for us. Christchurch is the next town east, and Poole is the harbour town to the west. The other Dorset towns are on the [Dorset](/areas/dorset/) page. A wall unit in a dining room is a different conversation from cooling a whole guest house. We size the room we are asked to do, from photos, measurements and a floor plan.',
       'The job we can show you is a dining room. Juliet asked us to fit air conditioning for her mother-in-law, who is in her 80s, so the room would be more comfortable in summer heat. We do not name her. On Sunday 19 July 2026 Dan fitted a Daikin 3.5kW wall unit, high on the dining-room wall. The outdoor unit is on a side wall, with white trunking, and the job included a fused spur. He was there from about 8am to 1pm. The job is complete.',
       'That was not Juliet’s first system with us. In June 2026 we had already fitted a Daikin 3.5kW back-to-back system at her own home in St Ives, near Ringwood. Back-to-back means the indoor and outdoor units sit on either side of the same wall. She then asked us to do the Bournemouth dining room.',
       `Published prices, and what they do not cover, are on the [air conditioning cost](/air-conditioning-cost/) page. A Clivet single room is the cheapest option we publish, from ${business.priceFrom} at 0% VAT. It is not a price for every brand. ${whatsappSend}. A survey is only if it is needed.`,
@@ -434,25 +435,25 @@ export const towns = [
     answerFaqs: [
       {
         q: 'Do you install air conditioning in Bournemouth?',
-        a: `Yes. Bournemouth is already named as inside the ${business.radiusMiles} mile radius of the Ringwood showroom at ${showroom}. Send photos, measurements and a floor plan and we quote remotely. ${whatsappSend}.`,
+        a: `Yes. Bournemouth is about 10 miles from the showroom at ${showroom}, and inside the ${business.radiusMiles} mile radius. Send photos, measurements and a floor plan and we quote remotely. ${whatsappSend}. A survey is only if it is needed.`,
       },
       {
-        q: 'What was fitted in the Bournemouth case study?',
-        a: 'A Daikin 3.5kW wall unit, high on a dining-room wall, for Juliet’s mother-in-law. Dan fitted it on Sunday 19 July 2026, from about 8am to 1pm. The outdoor unit is on a side wall with white trunking, and the job included a fused spur.',
+        q: 'Do you cover Boscombe, Southbourne and Westbourne?',
+        a: 'Yes. Boscombe, Southbourne and Westbourne are parts of Bournemouth, so we quote them the same way as the rest of the town. Christchurch and Poole are the next towns and have their own pages. The other Dorset towns are on the [Dorset](/areas/dorset/) page.',
       },
       {
         q: 'How much does air conditioning cost in Bournemouth?',
-        a: `The cheapest system we publish is a Clivet single room from ${business.priceFrom} at 0% VAT. That is the cheapest Clivet option, not a price for every brand. Multi-room systems from ${business.multiRoomFrom}. The [cost guide](/air-conditioning-cost/) sets out what those prices do and do not include.`,
+        a: `The cheapest system we publish is a Clivet single room from ${business.priceFrom} at 0% VAT. That is the cheapest Clivet option, not a price for every brand. Multi-room systems from ${business.multiRoomFrom}. Servicing is from ${business.servicingFrom}. The [cost guide](/air-conditioning-cost/) sets out what those prices do and do not include.`,
       },
     ],
     faqs: [
       {
-        q: 'Is the Bournemouth install a multi-room system?',
-        a: 'No. It is one Daikin 3.5kW wall unit in one dining room, with its own outdoor unit.',
+        q: 'How far is Bournemouth from the Ringwood showroom?',
+        a: `About 10 miles. The showroom is at ${showroom}. Christchurch Road is the Ringwood address, not the town of Christchurch. Bournemouth is inside the ${business.radiusMiles} mile radius, and you can visit the showroom to compare the units.`,
       },
       {
-        q: 'Can I read the full write-up?',
-        a: 'Yes. The Bournemouth case study has the photos, the facts and Juliet’s review.',
+        q: 'What was fitted in the Bournemouth case study?',
+        a: 'A Daikin 3.5kW wall unit, high on a dining-room wall, for Juliet’s mother-in-law. Dan fitted it on Sunday 19 July 2026, from about 8am to 1pm. The outdoor unit is on a side wall with white trunking, and the job included a fused spur. It is one room, with its own outdoor unit. The write-up is the [Bournemouth case study](/case-studies/bournemouth-daikin-air-conditioning/).',
       },
     ],
   },
