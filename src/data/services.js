@@ -62,7 +62,7 @@ export const services = [
       },
       {
         q: 'Do you offer finance?',
-        a: 'No. Finance is not offered at the moment.',
+        a: 'Yes. 0% finance is now available.',
       },
       {
         q: 'How long does a home install take?',
