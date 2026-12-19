@@ -8,7 +8,7 @@ export const buyerFaqs = [
     paragraphs: [
       `Our cheapest system is a Clivet single room from ${business.priceFrom} (0% VAT). A multi-room system, with two to four indoor units on one outdoor unit, is from ${business.multiRoomFrom} including VAT. Qualifying home air-to-air heat pump installs are 0% VAT until 31 March 2027.`,
       'Those are starting prices, not a quote for every house. The final figure depends on the room, the model, the pipe run, the drain, the electrical supply and how easy the outdoor position is to reach. The Energy Saving Trust puts a typical air-to-air heat pump at around £1,900 for one room and around £3,700 for a three-bedroom semi-detached house. Your home may sit above or below that.',
-      `Send photos, measurements and a floor plan of the rooms and the outside wall, including where the outdoor unit could go. ${whatsappSend}. We quote remotely from those, so there is no need for a home visit to get a price. If you are happy with the price, we schedule a survey only if it is needed, and a lot of the time it is not. Payment is 50% deposit and 50% on completion. We do not offer finance at the moment. Most jobs are done in a day. The current lead time is 4 to 8 weeks. We hold a lot of stock, so it is often sooner, but we do not promise an earlier date.`,
+      `Send photos, measurements and a floor plan of the rooms and the outside wall, including where the outdoor unit could go. ${whatsappSend}. We quote remotely from those, so there is no need for a home visit to get a price. If you are happy with the price, we schedule a survey only if it is needed, and a lot of the time it is not. Payment is 50% deposit and 50% on completion. 0% finance is now available. Most jobs are done in a day. The current lead time is 4 to 8 weeks. We hold a lot of stock, so it is often sooner, but we do not promise an earlier date.`,
       `You can see Mitsubishi Electric units working in the showroom at ${showroom}, Tuesday to Saturday, 10am to 4pm, closed Sunday and Monday. We cover ${business.radiusMiles} miles around Ringwood, including Ferndown, Christchurch, Wimborne, Fordingbridge, Verwood, St Leonards and New Milton.`,
     ],
     sources: [
@@ -154,7 +154,7 @@ const otherFaqs = [
   },
   {
     q: 'Do you offer finance?',
-    a: 'No. Finance is not offered at the moment.',
+    a: 'Yes. 0% finance is now available.',
   },
   {
     q: 'When is the showroom open?',

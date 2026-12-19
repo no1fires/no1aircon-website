@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import AnnounceStrip from '../components/AnnounceStrip.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import GoogleReviews from '../components/GoogleReviews.astro';
@@ -81,6 +82,7 @@ const whatsapp = business.whatsappIntl
   {!INDEXABLE && (
     <p class="preview-bar">Preview site. Pages are set to noindex until INDEXABLE is turned on in the business details.</p>
   )}
+  <AnnounceStrip />
   <Header />
   <main id="main-content">
     <slot />

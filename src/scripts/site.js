@@ -404,6 +404,30 @@ function setupInstall(root, dialog) {
   window.addEventListener('resize', buildDots);
 }
 
+function setupAnnounceQuote() {
+  const link = document.querySelector('[data-announce-quote]');
+  if (!link) return;
+  if (document.getElementById('quote')) {
+    link.setAttribute('href', '#quote');
+    return;
+  }
+  const form = document.querySelector('.quote-card, .quote-band, form');
+  if (!form) return;
+  if (!form.id) form.id = 'quote-form';
+  link.setAttribute('href', `#${form.id}`);
+}
+
+function setupAnnounceOffset() {
+  const strip = document.querySelector('.announce-strip');
+  if (!strip) return;
+  const apply = () => {
+    document.documentElement.style.setProperty('--announce', `${strip.offsetHeight}px`);
+  };
+  apply();
+  window.addEventListener('resize', apply);
+  if (document.fonts?.ready) document.fonts.ready.then(apply);
+}
+
 setupConsent();
 setupNav();
 setupFaq();
@@ -412,3 +436,5 @@ setupForms();
 setupMaps();
 setupGuideFocus();
 setupInstalls();
+setupAnnounceQuote();
+setupAnnounceOffset();

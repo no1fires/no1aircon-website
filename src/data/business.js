@@ -40,8 +40,8 @@ export const business = {
   servicingFrom: '£125',
   facebook: 'https://www.facebook.com/profile.php?id=61587422684398',
   instagram: 'https://www.instagram.com/no1aircon1/',
-  // Danny: finance is not offered at the moment. Leave this empty so the
-  // old "0% finance ... £25 a week" line is not shown.
+  // 0% finance is available. Leave this empty until lender, term and
+  // eligibility are confirmed, so unpublished finance terms are not shown.
   financeNote: '',
   warranty: 'Installations come with a 5 year warranty that covers parts and labour.',
   // Stated on the current site. Do not publish an F-Gas or REFCOM number.
@@ -135,7 +135,7 @@ export const faqs = [
   },
   {
     q: 'Do you offer finance?',
-    a: 'No. Finance is not offered at the moment.',
+    a: 'Yes. 0% finance is now available.',
   },
   {
     q: 'When is the showroom open?',
